@@ -1,0 +1,16 @@
+[project]
+name = "aurorax-project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "langchain-core>=0.3.0",
+    "langchain>=0.3.0",
+    "langchain-community>=0.3.0",
+    "langchain-google-genai>=2.0.0",
+    "langchain-qdrant>=0.2.0",
+    "qdrant-client>=1.9.0",
+    "fastembed>=0.3.0",
+    "python-dotenv>=1.0.0",
+]

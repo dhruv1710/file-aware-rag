@@ -1,0 +1,11 @@
+Grocery items
+Milk
+Bread
+Eggs
+Apples
+Cheese
+Rice
+Chicken
+Spinach
+Coffee
+Sugar
